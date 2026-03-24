@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>法律条款 - 隐私政策与服务条款 | 北京慧练技术开发有限公司</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; line-height: 1.6; color: #333; background: #f8fafc; }
+        .container { max-width: 1000px; margin: 0 auto; padding: 0 2rem; }
+        
+        .navbar {
+            background: #000000;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            padding: 1rem 0;
+        }
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+        .logo-img { height: 32px; }
+        .logo-text { color: white; font-size: 1.25rem; font-weight: 700; }
+        .nav-links a {
+            color: #e5e7eb;
+            text-decoration: none;
+            margin-left: 2rem;
+        }
+        .nav-links a:hover { color: #F97316; }
+        
+        .legal-page {
+            padding-top: 100px;
+            padding-bottom: 50px;
+            min-height: 100vh;
+        }
+        
+        .legal-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        .legal-header h1 {
+            font-size: 2.5rem;
+            color: #1e293b;
+            margin-bottom: 0.5rem;
+        }
+        .legal-header p {
+            color: #64748b;
+            font-size: 1rem;
+        }
+        .company-badge {
+            display: inline-block;
+            background: #F97316;
+            color: white;
+            padding: 0.5rem 1.5rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            margin-top: 1rem;
+        }
+        
+        .legal-tabs {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            background: white;
+            padding: 1rem;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        .tab-btn {
+            padding: 0.75rem 2rem;
+            border: 2px solid #e2e8f0;
+            background: white;
+            color: #475569;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s;
+            flex: 1;
+        }
+        .tab-btn.active {
+            background: #F97316;
+            color: white;
+            border-color: #F97316;
+        }
+        
+        .legal-content {
+            display: none;
+            background: white;
+            border-radius: 16px;
+            padding: 3rem;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+            border: 1px solid #e2e8f0;
+        }
+        .legal-content.active { display: block; }
+        
+        .legal-title {
+            color: #1e293b;
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid #F97316;
+            padding-bottom: 0.5rem;
+        }
+        .last-updated {
+            color: #64748b;
+            font-style: italic;
+            margin-bottom: 2rem;
+            font-size: 0.95rem;
+        }
+        .company-info {
+            background: #f8fafc;
+            padding: 1.5rem;
+            border-radius: 12px;
+            margin-bottom: 2rem;
+            border-left: 4px solid #F97316;
+        }
+        
+        .section {
+            margin-bottom: 2.5rem;
+        }
+        .section-title {
+            color: #1e293b;
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+        .section-content {
+            color: #475569;
+            line-height: 1.8;
+        }
+        .section-content p { margin-bottom: 1rem; }
+        .section-content ul { margin-left: 2rem; margin-bottom: 1rem; }
+        .section-content li { margin-bottom: 0.5rem; }
+        
+        .contact-block {
+            background: #f8fafc;
+            padding: 2rem;
+            border-radius: 12px;
+            margin: 2rem 0;
+        }
+        
+        .back-home {
+            display: inline-block;
+            margin-top: 2rem;
+            color: #F97316;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        
+        .footer {
+            background: #000000;
+            color: white;
+            padding: 2rem 0;
+            margin-top: 3rem;
+            text-align: center;
+        }
+        .footer p { color: #94a3b8; font-size: 0.9rem; }
+        
+        @media (max-width: 768px) {
+            .legal-content { padding: 1.5rem; }
+            .legal-title { font-size: 1.5rem; }
+            .tab-btn { padding: 0.5rem 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="logo.png" alt="慧练技术 Logo" class="logo-img">
+                <span class="logo-text">慧练技术</span>
+            </div>
+            <div class="nav-links">
+                <a href="index.html">返回首页</a>
+                <a href="contact.html">联系我们</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="legal-page">
+        <div class="container">
+            <div class="legal-header">
+                <h1>法律条款</h1>
+                <p>北京慧练技术开发有限公司 · 最后更新：2026年3月4日</p>
+                <span class="company-badge">统一社会信用代码：91110106MAK5CN4G29</span>
+            </div>
+            
+            <div class="legal-tabs">
+                <button class="tab-btn active" data-tab="privacy">隐私政策</button>
+                <button class="tab-btn" data-tab="terms">服务条款</button>
+            </div>
+            
+            <!-- 隐私政策 -->
+            <div class="legal-content active" id="privacy">
+                <h2 class="legal-title">隐私政策</h2>
+                <p class="last-updated">最后更新日期：2026年3月4日</p>
+                
+                <div class="company-info">
+                    <p><strong>北京慧练技术开发有限公司</strong>（统一社会信用代码：91110106MAK5CN4G29）</p>
+                    <p>注册地址：北京市丰台区造甲街110号27幢A3-253DC</p>
+                    <p>联系电话：135-0127-2756（高峰）</p>
+                    <p>电子邮箱：liftlogic@huilian-tech.com</p>
+                </div>
+                
+                <div class="section">
+                    <h3 class="section-title">1. 引言</h3>
+                    <div class="section-content">
+                        <p>北京慧练技术开发有限公司（以下简称“慧练技术”、“我们”或“我们的”）深知个人信息对您的重要性，并会尽全力保护您的个人信息安全可靠。本隐私政策（以下简称“本政策”）旨在向您说明我们如何收集、使用、存储、保护及共享您的个人信息。</p>
+                        <p>通过使用我们的产品Lessway（以下简称“本应用”），即表示您同意本政策中所述的数据收集和使用做法。如果您不同意本政策，请勿使用本应用。</p>
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <h3 class="section-title">2. 我们收集的信息</h3>
+                    <div class="section-content">
+                        <p><strong>2.1 您主动提供的信息：</strong></p>
+                        <ul>
+                            <li>账户信息：注册时提供的电子邮箱地址、手机号码、密码</li>
+                            <li>个人资料：年龄、性别、身高、体重、健身目标、健身经验水平</li>
+                            <li>健康数据：训练记录、身体指标（体脂率、心率数据等，如您选择记录）</li>
+                            <li>内容数据：您创建的训练计划、健身笔记、照片、评论和反馈</li>
+                        </ul>
+                        
+                        <p><strong>2.2 自动收集的信息：</strong></p>
+                        <ul>
+                            <li>使用数据：应用内行为数据（功能使用频率、页面浏览记录）</li>
+                            <li>设备信息：设备类型、操作系统版本、IP地址</li>
+                            <li>日志信息：诊断数据、错误报告、崩溃日志</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <h3 class="section-title">3. 我们如何使用您的信息</h3>
+                    <div class="section-content">
+                        <p>我们使用您的信息用于以下目的：</p>
+                        <ul>
+                            <li>创建和管理您的账户</li>
+                            <li>提供个性化的健身计划和训练建议</li>
+                            <li>跟踪您的健身进度和目标完成情况</li>
+                            <li>改进应用功能和用户体验</li>
+                            <li>响应您的咨询和请求</li>
+                            <li>发送重要通知（服务变更、条款更新、安全警报）</li>
+                            <li>分析使用模式和趋势，改进产品性能</li>
+                            <li>验证用户身份，防止欺诈，保护用户安全</li>
+                            <li>遵守法律义务</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <h3 class="section-title">4. 数据共享与披露</h3>
+                    <div class="section-content">
+                        <p><strong>我们仅在以下情况共享您的信息：</strong></p>
+                        <ul>
+                            <li><strong>征得您的同意：</strong>在获得您明确同意的情况下共享信息。</li>
+                            <li><strong>与服务提供商共享：</strong>与我们合作的第三方服务提供商（如云存储服务商、数据分析服务商）。这些服务提供商只能按我们的指示处理数据，并有义务保护您的数据。</li>
+                            <li><strong>法律要求：</strong>为遵守法律义务、法规或政府要求；响应有效的法律程序；保护我们的权利、财产或安全。</li>
+                            <li><strong>业务转移：</strong>在公司合并、收购、资产出售的情况下，我们会要求新实体继续遵守本隐私政策。</li>
+                            <li><strong>聚合数据：</strong>与合作伙伴共享汇总的、匿名化的统计信息，这些信息无法用于识别您的身份。</li>
+                        </ul>
+                        <p><strong>我们不会：</strong>出售您的个人信息给任何第三方。</p>
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <h3 class="section-title">5. 数据存储与安全</h3>
+                    <div class="section-content">
+                        <p><strong>5.1 数据存储</strong>：我们的服务器位于中国。如果您从其他国家或地区访问我们的服务，您的信息可能会被传输到中国并在那里处理。</p>
+                        <p><strong>5.2 数据安全措施</strong>：我们采取合理的技术和组织措施保护您的个人信息安全，包括：</p>
+                        <ul>
+                            <li>数据加密传输</li>
+                            <li>访问控制，限制对您个人信息的访问权限</li>
+                            <li>定期安全评估</li>
+                        </ul>
+                        <p><strong>5.3 免责声明</strong>：尽管我们采取这些安全措施，但互联网上的数据传输或电子存储方法都不是100%安全的。我们无法保证数据的绝对安全。</p>
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <h3 class="section-title">6. 数据保留</h3>
+                    <div class="section-content">
+                        <p>我们仅在实现本政策所述目的所需的时间内保留您的个人信息，除非法律要求或允许更长的保留期。当不再需要个人信息时，我们会安全地删除或匿名化处理。</p>
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <h3 class="section-title">7. 您的权利</h3>
+                    <div class="section-content">
+                        <p>您拥有以下权利：</p>
+                        <ul>
+                            <li><strong>访问权：</strong>请求访问我们持有的关于您的个人信息</li>
+                            <li><strong>更正权：</strong>请求更正不准确或不完整的个人信息</li>
+                            <li><strong>删除权：</strong>请求删除您的个人信息</li>
+                            <li><strong>撤回同意权：</strong>随时撤回您之前给予的同意</li>
+                        </ul>
+                        <p>要行使这些权利，请通过第10节的联系方式与我们联系。我们将在30天内响应您的请求。</p>
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <h3 class="section-title">8. 儿童隐私</h3>
+                    <div class="section-content">
+                        <p>我们的服务不面向13岁以下的儿童。我们不会有意收集13岁以下儿童的个人信息。如果您是父母或监护人，并且认为您的孩子向我们提供了个人信息，请与我们联系，我们将采取措施尽快删除这些信息。</p>
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <h3 class="section-title">9. 政策变更</h3>
+                    <div class="section-content">
+                        <p>我们可能不时更新本隐私政策。我们会在政策变更生效前通过应用内通知或电子邮件通知您重大变更。本政策顶部的“最后更新日期”表示最新修订日期。在变更生效后继续使用我们的服务，即表示您接受更新后的隐私政策。</p>
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <h3 class="section-title">10. 联系我们</h3>
+                    <div class="section-content">
+                        <div class="contact-block">
+                            <p><strong>北京慧练技术开发有限公司</strong></p>
+                            <p>法定代表人：高峰</p>
+                            <p>注册地址：北京市丰台区造甲街110号27幢A3-253DC</p>
+                            <p>联系电话：135-0127-2756（高峰）</p>
+                            <p>备用电话：186-1082-4928（朱辰妍）</p>
+                            <p>电子邮箱：liftlogic@huilian-tech.com（数据保护负责人）</p>
+                            <p>官方网站：https://huilian-tech.com</p>
+                        </div>
+                        <p>我们将在30天内回复您的询问。如果您对我们的回复不满意，您有权向相关数据保护机构投诉。</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 服务条款 -->
+            <div class="legal-content" id="terms">
+                <h2 class="legal-title">服务条款</h2>
+                <p class="last-updated">最后更新日期：2026年3月4日</p>
+                
+                <div class="company-info">
+                    <p><strong>北京慧练技术开发有限公司</strong>（统一社会信用代码：91110106MAK5CN4G29）</p>
+                    <p>注册地址：北京市丰台区造甲街110号27幢A3-253DC</p>
+                </div>
+                
+                <div class="section">
+                    <h3 class="section-title">1. 协议的接受</h3>
+                    <div class="section-content">
+                        <p>欢迎使用北京慧练技术开发有限公司（以下简称“慧练技术”、“我们”或“我们的”）提供的Lessway健身应用及相关服务。本服务条款（以下简称“条款”）是您与我们之间就使用本应用及相关服务达成的法律协议。</p>
+                        <p>通过下载、安装、访问或使用本应用，即表示您已阅读、理解并同意接受本条款的所有规定。如果您不同意本条款的任何内容，请立即停止使用本应用。</p>
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <h3 class="section-title">2. 使用资格</h3>
+                    <div class="section-content">
+                        <p>您必须年满13周岁才能使用本应用。如果您未满18周岁，您应在父母或监护人的指导下使用本服务。您声明并保证您具有完全民事行为能力，能够独立承担法律责任。</p>
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <h3 class="section-title">3. 服务说明</h3>
+                    <div class="section-content">
+                        <p>Lessway是一款基于20年真实训练经验的健身辅助应用，提供以下功能：</p>
+                        <ul>
+                            <li>个性化训练计划制定</li>
+                            <li>训练数据追踪</li>
+                            <li>社区互动与打赏功能</li>
+                            <li>健康数据管理</li>
+                            <li>教练咨询服务（即将上线）</li>
+                        </ul>
+                        <p><strong>重要提示：</strong>本应用提供的健康信息、训练建议和分析报告仅供参考，不构成医疗建议、诊断或治疗方案。在开始任何新的健身计划前，请咨询医疗专业人员，特别是如果您有健康状况、受伤或其他健康问题。</p>
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <h3 class="section-title">4. 账户注册与安全</h3>
+                    <div class="section-content">
+                        <p>要使用本应用的全部功能，您需要注册一个账户。您应对您的账户和密码承担全部责任。任何使用您的账户和密码进行的操作均视为您本人的行为。如果您发现任何未经授权的账户使用行为，应立即通知我们。</p>
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <h3 class="section-title">5. 用户行为规范</h3>
+                    <div class="section-content">
+                        <p>您同意仅将本应用用于合法目的。您不得：</p>
+                        <ul>
+                            <li>以任何方式干扰、破坏本应用的正常运行</li>
+                            <li>未经授权访问其他用户的账户或数据</li>
+                            <li>上传任何非法、侵权、诽谤、淫秽、威胁性或骚扰性内容</li>
+                            <li>使用任何自动化工具访问或收集服务数据</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <h3 class="section-title">6. 知识产权</h3>
+                    <div class="section-content">
+                        <p>本应用及其所有内容，包括但不限于文本、图形、徽标、图像、软件，均为我们的财产，受中国和国际知识产权法保护。未经我们明确书面许可，您不得复制、修改、分发或出租本应用的任何部分。</p>
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <h3 class="section-title">7. 付费服务</h3>
+                    <div class="section-content">
+                        <p>本应用可能提供免费和付费功能。付费功能的详细说明和价格会在应用内明确标示。订阅服务会自动续订，除非您在续订日期前取消。所有购买均不可退款，除非适用法律另有规定。</p>
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <h3 class="section-title">8. 免责声明</h3>
+                    <div class="section-content">
+                        <p>本应用按“现状”和“可用”提供。我们不保证服务将不受中断或错误。您理解体育锻炼存在固有风险。您同意自行承担使用本应用及其建议的风险，包括但不限于身体伤害的风险。我们对因使用本应用而导致的任何伤害、损失或损害不承担责任。</p>
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <h3 class="section-title">9. 责任限制</h3>
+                    <div class="section-content">
+                        <p>在法律允许的最大范围内，我们及我们的董事、员工、代理商均不对因使用本应用而导致的任何间接、附带、特殊或惩罚性损害承担责任，包括但不限于利润损失、数据损失、人身伤害。</p>
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <h3 class="section-title">10. 服务变更与终止</h3>
+                    <div class="section-content">
+                        <p>我们保留随时修改、暂停或终止本应用的权利，无需提前通知。如果我们有合理理由认为您违反了本条款，我们可能暂停或终止您的账户。</p>
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <h3 class="section-title">11. 条款修改</h3>
+                    <div class="section-content">
+                        <p>我们可能不时更新本条款。重大变更将在生效前通过电子邮件通知您。在变更生效后继续使用本应用，即表示您接受更新后的条款。</p>
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <h3 class="section-title">12. 管辖法律</h3>
+                    <div class="section-content">
+                        <p>本条款受中华人民共和国法律管辖。因本条款引起的任何争议，双方应首先通过友好协商解决；协商不成的，任何一方均有权将争议提交至北京市丰台区人民法院诉讼解决。</p>
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <h3 class="section-title">13. 联系我们</h3>
+                    <div class="section-content">
+                        <p>如果您对本条款有任何疑问，请联系我们：</p>
+                        <p>北京慧练技术开发有限公司<br>
+                        电子邮箱：liftlogic@huilian-tech.com<br>
+                        联系电话：135-0127-2756<br>
+                        注册地址：北京市丰台区造甲街110号27幢A3-253DC</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 2rem;">
+                <a href="index.html" class="back-home">
+                    <i class="fas fa-arrow-left"></i> 返回首页
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 北京慧练技术开发有限公司 版权所有 | 统一社会信用代码：91110106MAK5CN4G29</p>
+            <p style="margin-top: 0.5rem;">邮箱：liftlogic@huilian-tech.com | 电话：135-0127-2756</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const tabBtns = document.querySelectorAll('.tab-btn');
+            
+            tabBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    tabBtns.forEach(b => b.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    document.querySelectorAll('.legal-content').forEach(c => c.classList.remove('active'));
+                    
+                    const tabId = this.dataset.tab;
+                    if (tabId === 'privacy') {
+                        document.getElementById('privacy').classList.add('active');
+                    } else {
+                        document.getElementById('terms').classList.add('active');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

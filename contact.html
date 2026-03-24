@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>联系我们 - 北京慧练技术开发有限公司</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; line-height: 1.6; color: #333; background: #f8fafc; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
+        
+        .navbar {
+            background: #000000;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            padding: 1rem 0;
+        }
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+        .logo-img { height: 32px; }
+        .logo-text { color: white; font-size: 1.25rem; font-weight: 700; }
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+        }
+        .nav-links a {
+            color: #e5e7eb;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        .nav-links a:hover { color: #F97316; }
+        
+        .contact-page {
+            padding-top: 80px;
+            min-height: 100vh;
+        }
+        
+        .contact-hero {
+            background: linear-gradient(135deg, #000000 0%, #F97316 100%);
+            color: white;
+            padding: 4rem 0;
+            text-align: center;
+        }
+        .contact-hero h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+        }
+        .contact-hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        .contact-section {
+            padding: 4rem 0;
+        }
+        
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+        
+        .contact-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            border: 1px solid #e2e8f0;
+            text-align: center;
+        }
+        
+        .contact-icon {
+            width: 80px;
+            height: 80px;
+            background: #F97316;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            color: white;
+            font-size: 2rem;
+        }
+        
+        .contact-card h3 {
+            font-size: 1.5rem;
+            color: #1e293b;
+            margin-bottom: 1rem;
+        }
+        
+        .contact-card p {
+            color: #475569;
+            line-height: 1.8;
+            margin-bottom: 0.5rem;
+        }
+        
+        .contact-card .detail {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #F97316;
+            margin-top: 1rem;
+        }
+        
+        .company-detail {
+            background: white;
+            padding: 2rem;
+            border-radius: 16px;
+            border: 1px solid #e2e8f0;
+            margin: 2rem 0;
+        }
+        .detail-row {
+            display: flex;
+            padding: 1rem 0;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        .detail-row:last-child { border-bottom: none; }
+        .detail-label {
+            width: 150px;
+            font-weight: 600;
+            color: #1e293b;
+        }
+        .detail-value {
+            color: #475569;
+            flex: 1;
+        }
+        
+        .map-container {
+            background: white;
+            padding: 2rem;
+            border-radius: 16px;
+            border: 1px solid #e2e8f0;
+            margin: 3rem 0;
+            text-align: center;
+        }
+        .map-placeholder {
+            width: 100%;
+            height: 300px;
+            background: #f1f5f9;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #64748b;
+            border: 2px dashed #cbd5e1;
+            margin: 1.5rem 0;
+        }
+        
+        .form-container {
+            background: white;
+            padding: 3rem;
+            border-radius: 16px;
+            border: 1px solid #e2e8f0;
+            margin: 3rem 0;
+        }
+        .form-group { margin-bottom: 1.5rem; }
+        .form-label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: #1e293b;
+        }
+        .form-input, .form-textarea {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid #e2e8f0;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-family: 'Inter', sans-serif;
+        }
+        .form-input:focus, .form-textarea:focus {
+            outline: none;
+            border-color: #F97316;
+        }
+        .form-textarea { min-height: 150px; }
+        .submit-btn {
+            background: #F97316;
+            color: white;
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            width: 100%;
+        }
+        .submit-btn:hover { background: #ea580c; }
+        
+        .footer {
+            background: #000000;
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+        }
+        .footer p { color: #94a3b8; font-size: 0.9rem; }
+        
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .detail-row { flex-direction: column; }
+            .detail-label { width: auto; }
+            .form-container { padding: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="logo.png" alt="慧练技术 Logo" class="logo-img">
+                <span class="logo-text">慧练技术</span>
+            </div>
+            <div class="nav-links">
+                <a href="index.html">首页</a>
+                <a href="index.html#company">公司介绍</a>
+                <a href="index.html#product">旗下产品</a>
+                <a href="contact.html" style="color: #F97316;">联系方式</a>
+                <a href="legal.html">法律条款</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="contact-page">
+        <section class="contact-hero">
+            <div class="container">
+                <h1>联系我们</h1>
+                <p>如有任何问题，欢迎随时与我们联系</p>
+            </div>
+        </section>
+
+        <section class="contact-section">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h3>创始人 · 高峰</h3>
+                        <p>电话：135-0127-2756</p>
+                        <p>邮箱：liftlogic@huilian-tech.com</p>
+                        <p class="detail">首席内容官 · 20年训练经验</p>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-user-cog"></i>
+                        </div>
+                        <h3>联合创始人 · 朱辰妍</h3>
+                        <p>电话：186-1082-4928</p>
+                        <p>邮箱：liftlogic@huilian-tech.com</p>
+                        <p class="detail">CTO · 全栈工程师</p>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>统一联系邮箱</h3>
+                        <p>liftlogic@huilian-tech.com</p>
+                        <p class="detail">所有咨询统一由此邮箱处理</p>
+                    </div>
+                </div>
+
+                <div class="company-detail">
+                    <h3 style="text-align: center; margin-bottom: 1.5rem;">公司详细信息</h3>
+                    <div class="detail-row">
+                        <span class="detail-label">公司全称</span>
+                        <span class="detail-value">北京慧练技术开发有限公司</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-label">统一社会信用代码</span>
+                        <span class="detail-value" style="font-weight: 600;">91110106MAK5CN4G29</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-label">法定代表人</span>
+                        <span class="detail-value">高峰</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-label">注册地址</span>
+                        <span class="detail-value">北京市丰台区造甲街110号27幢A3-253DC</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-label">成立日期</span>
+                        <span class="detail-value">2026年01月15日</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-label">联系电话</span>
+                        <span class="detail-value">135-0127-2756 (高峰) / 186-1082-4928 (朱辰妍)</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-label">电子邮箱</span>
+                        <span class="detail-value">liftlogic@huilian-tech.com</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-label">官方网站</span>
+                        <span class="detail-value">https://huilian-tech.com</span>
+                    </div>
+                </div>
+
+                <div class="map-container">
+                    <h3>注册地址</h3>
+                    <div class="map-placeholder">
+                        <div>
+                            <i class="fas fa-map" style="font-size: 3rem; color: #94a3b8; margin-bottom: 1rem; display: block;"></i>
+                            <p>北京市丰台区造甲街110号27幢A3-253DC</p>
+                        </div>
+                    </div>
+                    <p style="color: #64748b; margin-top: 1rem;">* 此为注册地址，办公地址请通过电话或邮件联系确认</p>
+                </div>
+
+                <div class="form-container">
+                    <h3 style="text-align: center; margin-bottom: 2rem;">在线留言</h3>
+                    <form onsubmit="event.preventDefault(); alert('感谢您的留言，我们会尽快回复！');">
+                        <div class="form-group">
+                            <label class="form-label">您的姓名 *</label>
+                            <input type="text" class="form-input" required placeholder="请输入您的姓名">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">电子邮箱 *</label>
+                            <input type="email" class="form-input" required placeholder="请输入您的邮箱">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">联系电话</label>
+                            <input type="tel" class="form-input" placeholder="请输入您的电话">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">留言类型</label>
+                            <select class="form-input">
+                                <option>商务合作</option>
+                                <option>技术支持</option>
+                                <option>产品咨询</option>
+                                <option>其他</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">留言内容 *</label>
+                            <textarea class="form-textarea" required placeholder="请详细描述您的问题或需求..."></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">提交留言</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 北京慧练技术开发有限公司 版权所有</p>
+            <p>统一社会信用代码：91110106MAK5CN4G29 | 邮箱：liftlogic@huilian-tech.com</p>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelector('.menu-toggle')?.addEventListener('click', function() {
+            const navLinks = document.querySelector('.nav-links');
+            navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
+        });
+    </script>
+</body>
+</html>

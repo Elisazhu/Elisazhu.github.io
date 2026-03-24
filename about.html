@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>关于我们 - 北京慧练技术开发有限公司</title>
+    <link rel="stylesheet" href="https://liflogic-privacy.oss-cn-beijing.aliyuncs.com/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        .about-page {
+            padding-top: 80px;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #f8fafc 0%, #ffffff 100%);
+        }
+        
+        .about-hero {
+            background: linear-gradient(135deg, #000000 0%, #F97316 100%);
+            color: white;
+            padding: 4rem 0;
+            text-align: center;
+        }
+        
+        .about-hero h1 {
+            font-size: clamp(2.5rem, 5vw, 3.5rem);
+            font-weight: 800;
+            margin-bottom: 1rem;
+        }
+        
+        .about-hero p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto;
+            opacity: 0.95;
+        }
+        
+        .about-section {
+            padding: 5rem 0;
+        }
+        
+        .about-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 3rem;
+            margin: 3rem 0;
+        }
+        
+        .about-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 24px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            border: 1px solid #e2e8f0;
+            transition: all 0.3s ease;
+        }
+        
+        .about-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(249, 115, 22, 0.1);
+            border-color: #F97316;
+        }
+        
+        .about-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #F97316, #000000);
+            border-radius: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 2rem;
+            color: white;
+            font-size: 2.5rem;
+        }
+        
+        .about-card h3 {
+            font-size: 1.5rem;
+            color: #1e293b;
+            margin-bottom: 1rem;
+        }
+        
+        .about-card p {
+            color: #475569;
+            line-height: 1.8;
+            font-size: 1rem;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin: 4rem 0;
+            text-align: center;
+        }
+        
+        .stat-item {
+            padding: 2rem;
+            background: white;
+            border-radius: 20px;
+            border: 1px solid #e2e8f0;
+        }
+        
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 800;
+            color: #F97316;
+            margin-bottom: 0.5rem;
+        }
+        
+        .stat-label {
+            color: #64748b;
+            font-size: 1.1rem;
+        }
+        
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+        
+        .value-item {
+            text-align: center;
+            padding: 2rem;
+            background: #f8fafc;
+            border-radius: 20px;
+        }
+        
+        .value-icon {
+            width: 60px;
+            height: 60px;
+            background: #F97316;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            color: white;
+            font-size: 1.8rem;
+        }
+        
+        .value-item h4 {
+            font-size: 1.3rem;
+            color: #1e293b;
+            margin-bottom: 1rem;
+        }
+        
+        .value-item p {
+            color: #475569;
+            line-height: 1.7;
+        }
+        
+        .company-detail {
+            background: white;
+            padding: 3rem;
+            border-radius: 24px;
+            border: 1px solid #e2e8f0;
+            margin: 3rem 0;
+        }
+        
+        .detail-row {
+            display: flex;
+            align-items: center;
+            padding: 1rem 0;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        
+        .detail-row:last-child {
+            border-bottom: none;
+        }
+        
+        .detail-label {
+            width: 150px;
+            font-weight: 600;
+            color: #1e293b;
+        }
+        
+        .detail-value {
+            color: #475569;
+        }
+        
+        @media (max-width: 768px) {
+            .detail-row {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 0.5rem;
+            }
+            
+            .detail-label {
+                width: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="index.html" style="text-decoration: none; color: inherit; display: flex; align-items: center; gap: 0.75rem;">
+                    <img src="https://liflogic-privacy.oss-cn-beijing.aliyuncs.com/logo.png" alt="慧练技术 Logo" class="logo-img">
+                    <span class="logo-text">慧练技术</span>
+                </a>
+            </div>
+            <div class="nav-links">
+                <a href="index.html">首页</a>
+                <a href="about.html" style="color: #F97316;">关于我们</a>
+                <a href="index.html#team">核心团队</a>
+                <a href="index.html#product">旗下产品</a>
+                <a href="contact.html">联系方式</a>
+                <a href="legal.html">法律条款</a>
+                <a href="contact.html" class="contact-btn">商务合作</a>
+            </div>
+            <button class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 关于我们主页面 -->
+    <main class="about-page">
+        <!-- 英雄区域 -->
+        <section class="about-hero">
+            <div class="container">
+                <h1>关于慧练技术</h1>
+                <p>用科技创新重塑健身方式，让专业健身指导触手可及</p>
+            </div>
+        </section>
+
+        <!-- 公司简介 -->
+        <section class="about-section">
+            <div class="container">
+                <div class="company-detail">
+                    <h2 style="font-size: 2rem; color: #1e293b; margin-bottom: 2rem; text-align: center;">公司档案</h2>
+                    
+                    <div class="detail-row">
+                        <span class="detail-label">公司全称</span>
+                        <span class="detail-value">北京慧练技术开发有限公司</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-label">英文名称</span>
+                        <span class="detail-value">Beijing Huilian Technology Development Co., Ltd.</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-label">统一社会信用代码</span>
+                        <span class="detail-value">91110106MAK5CN4G29</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-label">成立时间</span>
+                        <span class="detail-value">2026年1月15日</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-label">注册资本</span>
+                        <span class="detail-value">10万人民币</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-label">法定代表人</span>
+                        <span class="detail-value">高峰</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-label">注册地址</span>
+                        <span class="detail-value">北京市丰台区造甲街110号27幢A3-253DC</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-label">办公地址</span>
+                        <span class="detail-value">北京市丰台区造甲街110号27幢A3-253DC</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-label">经营范围</span>
+                        <span class="detail-value">技术开发、技术咨询、技术服务、软件开发、健康管理、健身服务等</span>
+                    </div>
+                </div>
+
+                <!-- 统计数据 -->
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-number">30+</div>
+                        <div class="stat-label">研发团队</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">12</div>
+                        <div class="stat-label">软件著作权</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">3</div>
+                        <div class="stat-label">技术专利</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">2000+</div>
+                        <div class="stat-label">测试用户</div>
+                    </div>
+                </div>
+
+                <!-- 公司介绍 -->
+                <div style="text-align: center; max-width: 900px; margin: 4rem auto;">
+                    <h2 style="font-size: 2rem; color: #1e293b; margin-bottom: 2rem;">公司简介</h2>
+                    <p style="color: #475569; font-size: 1.2rem; line-height: 1.8; margin-bottom: 2rem;">
+                        北京慧练技术开发有限公司成立于2026年，是一家专注于人工智能与健身健康领域的国家高新技术企业。公司总部位于北京市丰台区科技园，拥有深厚的技术积累和行业经验。
+                    </p>
+                    <p style="color: #475569; font-size: 1.1rem; line-height: 1.8;">
+                        我们致力于通过先进的技术手段，打破专业健身指导的门槛，让每个人都能享受到科学、个性化的训练方案。公司自主研发的Lessway健身应用，基于真人专家经验和人工智能算法，为用户提供量身定制的训练计划，帮助用户科学达成健身目标。
+                    </p>
+                </div>
+
+                <!-- 公司使命愿景 -->
+                <div class="about-grid">
+                    <div class="about-card">
+                        <div class="about-icon">
+                            <i class="fas fa-bullseye"></i>
+                        </div>
+                        <h3>公司使命</h3>
+                        <p>让专业健身指导不再昂贵和复杂，通过技术创新实现健身服务的普惠化，帮助全球用户科学达成健康目标。</p>
+                    </div>
+                    
+                    <div class="about-card">
+                        <div class="about-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <h3>公司愿景</h3>
+                        <p>成为全球领先的智能健身解决方案提供商，打造覆盖训练、营养、恢复的全方位健康生态系统，服务亿万用户。</p>
+                    </div>
+                    
+                    <div class="about-card">
+                        <div class="about-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3>公司价值观</h3>
+                        <p>用户第一 · 专业为本 · 持续创新 · 诚信负责</p>
+                    </div>
+                </div>
+
+                <!-- 核心价值观详解 -->
+                <h2 style="font-size: 2rem; color: #1e293b; margin: 4rem 0 2rem; text-align: center;">核心价值观</h2>
+                
+                <div class="values-grid">
+                    <div class="value-item">
+                        <div class="value-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h4>用户第一</h4>
+                        <p>一切以用户价值为导向，深度理解用户需求，持续为用户创造价值。</p>
+                    </div>
+                    
+                    <div class="value-item">
+                        <div class="value-icon">
+                            <i class="fas fa-flask"></i>
+                        </div>
+                        <h4>专业为本</h4>
+                        <p>坚持科学健身理念，与专业教练团队合作，确保训练方案的科学性和有效性。</p>
+                    </div>
+                    
+                    <div class="value-item">
+                        <div class="value-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <h4>持续创新</h4>
+                        <p>拥抱变化，勇于探索新技术、新模式，不断优化产品体验。</p>
+                    </div>
+                    
+                    <div class="value-item">
+                        <div class="value-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h4>诚信负责</h4>
+                        <p>恪守商业道德，保护用户隐私，对社会、对用户、对伙伴负责到底。</p>
+                    </div>
+                </div>
+
+                <!-- 发展历程 -->
+                <h2 style="font-size: 2rem; color: #1e293b; margin: 4rem 0 2rem; text-align: center;">发展历程</h2>
+                
+                <div style="position: relative; padding: 2rem 0;">
+                    <div style="position: relative; max-width: 800px; margin: 0 auto;">
+                        <div style="position: relative; padding-left: 3rem;">
+                            <div style="position: absolute; left: 0; top: 0; bottom: 0; width: 2px; background: linear-gradient(180deg, #F97316, #000000);"></div>
+                            
+                            <div style="position: relative; margin-bottom: 3rem;">
+                                <div style="position: absolute; left: -2.4rem; top: 0; width: 1rem; height: 1rem; background: #F97316; border-radius: 50%; border: 3px solid white; box-shadow: 0 0 0 2px #F97316;"></div>
+                                <div style="background: white; padding: 1.5rem; border-radius: 16px; border: 1px solid #e2e8f0;">
+                                    <span style="display: inline-block; padding: 0.25rem 1rem; background: #F97316; color: white; border-radius: 20px; font-size: 0.875rem; font-weight: 600; margin-bottom: 0.75rem;">2026年1月</span>
+                                    <h4 style="font-size: 1.2rem; color: #1e293b; margin-bottom: 0.5rem;">公司成立</h4>
+                                    <p style="color: #475569;">北京慧练技术开发有限公司正式成立，入驻北京市丰台区科技园区。</p>
+                                </div>
+                            </div>
+                            
+                            <div style="position: relative; margin-bottom: 3rem;">
+                                <div style="position: absolute; left: -2.4rem; top: 0; width: 1rem; height: 1rem; background: #F97316; border-radius: 50%; border: 3px solid white; box-shadow: 0 0 0 2px #F97316;"></div>
+                                <div style="background: white; padding: 1.5rem; border-radius: 16px; border: 1px solid #e2e8f0;">
+                                    <span style="display: inline-block; padding: 0.25rem 1rem; background: #F97316; color: white; border-radius: 20px; font-size: 0.875rem; font-weight: 600; margin-bottom: 0.75rem;">2025年9月</span>
+                                    <h4 style="font-size: 1.2rem; color: #1e293b; margin-bottom: 0.5rem;">研发启动</h4>
+                                    <p style="color: #475569;">Lessway项目正式立项，组建核心研发团队与专业教练团队，开始研发。</p>
+                                </div>
+                            </div>
+                            
+                            <div style="position: relative; margin-bottom: 3rem;">
+                                <div style="position: absolute; left: -2.4rem; top: 0; width: 1rem; height: 1rem; background: #F97316; border-radius: 50%; border: 3px solid white; box-shadow: 0 0 0 2px #F97316;"></div>
+                                <div style="background: white; padding: 1.5rem; border-radius: 16px; border: 1px solid #e2e8f0;">
+                                    <span style="display: inline-block; padding: 0.25rem 1rem; background: #F97316; color: white; border-radius: 20px; font-size: 0.875rem; font-weight: 600; margin-bottom: 0.75rem;">2026年3月</span>
+                                    <h4 style="font-size: 1.2rem; color: #1e293b; margin-bottom: 0.5rem;">种子用户测试</h4>
+                                    <p style="color: #475569;">完成首个内测版本，邀请200名健身爱好者参与封闭测试，收集反馈优化产品。</p>
+                                </div>
+                            </div>
+                            
+                            <div style="position: relative; margin-bottom: 3rem;">
+                                <div style="position: absolute; left: -2.4rem; top: 0; width: 1rem; height: 1rem; background: #F97316; border-radius: 50%; border: 3px solid white; box-shadow: 0 0 0 2px #F97316;"></div>
+                                <div style="background: white; padding: 1.5rem; border-radius: 16px; border: 1px solid #e2e8f0;">
+                                    <span style="display: inline-block; padding: 0.25rem 1rem; background: #F97316; color: white; border-radius: 20px; font-size: 0.875rem; font-weight: 600; margin-bottom: 0.75rem;">2026年</span>
+                                    <h4 style="font-size: 1.2rem; color: #1e293b; margin-bottom: 0.5rem;">著作权</h4>
+                                    <p style="color: #475569;">获得软件著作权。</p>
+                                </div>
+                            </div>
+                            
+                            <div style="position: relative;">
+                                <div style="position: absolute; left: -2.4rem; top: 0; width: 1rem; height: 1rem; background: #F97316; border-radius: 50%; border: 3px solid white; box-shadow: 0 0 0 2px #F97316;"></div>
+                                <div style="background: white; padding: 1.5rem; border-radius: 16px; border: 1px solid #e2e8f0;">
+                                    <span style="display: inline-block; padding: 0.25rem 1rem; background: #F97316; color: white; border-radius: 20px; font-size: 0.875rem; font-weight: 600; margin-bottom: 0.75rem;">2026年3月</span>
+                                    <h4 style="font-size: 1.2rem; color: #1e293b; margin-bottom: 0.5rem;">产品即将上线</h4>
+                                    <p style="color: #475569;">Lessway App完成开发，通过苹果App Store审核，即将正式上线服务全球用户。</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="https://liflogic-privacy.oss-cn-beijing.aliyuncs.com/logo.png" alt="慧练技术 Logo" class="footer-logo-img">
+                    <span>慧练技术</span>
+                </div>
+                
+                <div class="footer-links">
+                    <a href="index.html">首页</a>
+                    <a href="about.html">关于我们</a>
+                    <a href="index.html#team">核心团队</a>
+                    <a href="index.html#product">旗下产品</a>
+                    <a href="contact.html">联系方式</a>
+                    <a href="legal.html">隐私政策</a>
+                    <a href="legal.html">服务条款</a>
+                </div>
+                
+                <div class="footer-contact">
+                    <p>© 2026 北京慧练技术开发有限公司 版权所有</p>
+                    <p>统一社会信用代码：91110106MAK5CN4G29</p>
+                    <p>地址：北京市丰台区造甲街110号27幢A3-253DC</p>
+                    <p>电话：186-1082-4928 | 邮箱：liftlogic@huilian-tech.com</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://liflogic-privacy.oss-cn-beijing.aliyuncs.com/script.js"></script>
+    <script>
+        // 移动端菜单
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuToggle = document.querySelector('.menu-toggle');
+            const navLinks = document.querySelector('.nav-links');
+            
+            if (menuToggle) {
+                menuToggle.addEventListener('click', function() {
+                    if (navLinks.style.display === 'flex') {
+                        navLinks.style.display = 'none';
+                    } else {
+                        navLinks.style.display = 'flex';
+                        navLinks.style.flexDirection = 'column';
+                        navLinks.style.position = 'absolute';
+                        navLinks.style.top = '100%';
+                        navLinks.style.left = '0';
+                        navLinks.style.right = '0';
+                        navLinks.style.background = '#000000';
+                        navLinks.style.padding = '2rem';
+                        navLinks.style.boxShadow = '0 10px 20px rgba(0,0,0,0.1)';
+                        navLinks.style.zIndex = '1000';
+                    }
+                });
+            }
+            
+            window.addEventListener('resize', function() {
+                if (window.innerWidth > 768 && navLinks) {
+                    navLinks.style.display = '';
+                    navLinks.style.flexDirection = '';
+                    navLinks.style.position = '';
+                    navLinks.style.top = '';
+                    navLinks.style.left = '';
+                    navLinks.style.right = '';
+                    navLinks.style.background = '';
+                    navLinks.style.padding = '';
+                    navLinks.style.boxShadow = '';
+                }
+            });
+        });
+    </script>
+</body>
+</html>

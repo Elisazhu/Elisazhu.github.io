@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>北京慧练技术开发有限公司 - 官方主页</title>
+    <meta name="description" content="北京慧练技术开发有限公司官方主页。统一社会信用代码：91110106MAK5CN4G29。旗下产品Lessway，基于20年真实训练经验的智能健身应用。">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; line-height: 1.6; color: #333; background: #f8fafc; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
+        
+        /* 导航栏 */
+        .navbar {
+            background: #000000;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            padding: 1rem 0;
+        }
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+        .logo-img {
+            height: 32px;
+            width: auto;
+        }
+        .logo-text {
+            color: white;
+            font-size: 1.25rem;
+            font-weight: 700;
+        }
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+        }
+        .nav-links a {
+            color: #e5e7eb;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        .nav-links a:hover {
+            color: #F97316;
+        }
+        .contact-btn {
+            background: #F97316;
+            color: white !important;
+            padding: 0.5rem 1.5rem;
+            border-radius: 8px;
+        }
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+        
+        /* 英雄区域 */
+        .hero {
+            padding: 8rem 0 4rem;
+            background: linear-gradient(135deg, #000000 0%, #F97316 100%);
+            color: white;
+        }
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        .hero-title {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+        }
+        .hero-subtitle {
+    font-size: clamp(1rem, 2vw, 1.2rem); /* 保守缩放 */
+    text-align: center; /* 确保文字居中 */
+    opacity: 0.95;
+    margin-left: auto;  /* 通过自动外边距实现块级居中 */
+    margin-right: auto; /* 通过自动外边距实现块级居中 */
+    margin-bottom: var(--space-2xl);
+    max-width: 600px;
+    color: var(--white);
+    line-height: 1.7;
+}
+        .company-badge {
+            display: inline-block;
+            background: rgba(255,255,255,0.1);
+            padding: 0.5rem 1.5rem;
+            border-radius: 50px;
+            margin-bottom: 2rem;
+            font-size: 0.9rem;
+        }
+        .btn {
+            display: inline-block;
+            padding: 0.8rem 2rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            margin: 0 0.5rem;
+        }
+        .primary-btn {
+            background: #000000;
+            color: white;
+        }
+        .secondary-btn {
+            background: rgba(255,255,255,0.2);
+            color: white;
+            border: 1px solid rgba(255,255,255,0.3);
+        }
+        
+        /* 公司信息卡片 */
+        .company-info {
+            padding: 4rem 0;
+            background: white;
+        }
+        .info-card {
+            background: #f8fafc;
+            border-radius: 16px;
+            padding: 2rem;
+            border: 1px solid #e2e8f0;
+            margin-bottom: 2rem;
+        }
+        .info-row {
+            display: flex;
+            padding: 1rem 0;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        .info-row:last-child {
+            border-bottom: none;
+        }
+        .info-label {
+            width: 150px;
+            font-weight: 600;
+            color: #1e293b;
+        }
+        .info-value {
+            color: #475569;
+            flex: 1;
+        }
+        .credit-code {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #F97316;
+            letter-spacing: 1px;
+            text-align: center;
+            margin: 2rem 0;
+        }
+        
+        /* 产品介绍 */
+        .product {
+            padding: 4rem 0;
+            background: #f8fafc;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            color: #1e293b;
+            margin-bottom: 3rem;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        .product-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 16px;
+            border: 1px solid #e2e8f0;
+        }
+        .product-icon {
+            width: 60px;
+            height: 60px;
+            background: #F97316;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+        .product-card h3 {
+            color: #1e293b;
+            margin-bottom: 1rem;
+        }
+        .product-card p {
+            color: #475569;
+            line-height: 1.7;
+        }
+        
+        /* 页脚 */
+        .footer {
+            background: #000000;
+            color: white;
+            padding: 3rem 0;
+        }
+        .footer-content {
+            display: grid;
+            grid-template-columns: 1fr 2fr 1fr;
+            gap: 2rem;
+        }
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+        .footer-links {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+        .footer-links a {
+            color: #cbd5e1;
+            text-decoration: none;
+        }
+        .footer-links a:hover {
+            color: #F97316;
+        }
+        .footer-contact p {
+            color: #94a3b8;
+            margin: 0.5rem 0;
+            font-size: 0.9rem;
+        }
+        .footer-note {
+            margin-top: 2rem;
+            text-align: center;
+            color: #64748b;
+            font-size: 0.85rem;
+            border-top: 1px solid #374151;
+            padding-top: 2rem;
+        }
+        
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .menu-toggle { display: block; }
+            .footer-content { grid-template-columns: 1fr; }
+            .info-row { flex-direction: column; }
+            .info-label { width: auto; margin-bottom: 0.25rem; }
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="logo.png" alt="慧练技术 Logo" class="logo-img">
+                <span class="logo-text">慧练技术</span>
+            </div>
+            <div class="nav-links">
+                <a href="index.html">首页</a>
+                <a href="#company">公司信息</a>
+                <a href="#product">旗下产品</a>
+                <a href="contact.html">联系方式</a>
+                <a href="legal.html">隐私政策</a>
+                <a href="legal.html">服务条款</a>
+                <a href="contact.html" class="contact-btn">商务合作</a>
+            </div>
+            <button class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 英雄区域 -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <span class="company-badge">
+                    <i class="fas fa-check-circle"></i> 统一社会信用代码：91110106MAK5CN4G29
+                </span>
+                <h1 class="hero-title">北京慧练技术开发有限公司</h1>
+                <p class="hero-subtitle">基于20年真实训练经验，打造个性化智能健身应用 Lessway</p>
+                <div>
+                    <a href="#company" class="btn primary-btn">公司信息</a>
+                    <a href="legal.html" class="btn secondary-btn">隐私政策</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 公司信息 -->
+    <section id="company" class="company-info">
+        <div class="container">
+            <h2 class="section-title">公司信息</h2>
+            <div class="info-card">
+                <div class="info-row">
+                    <span class="info-label">公司全称</span>
+                    <span class="info-value">北京慧练技术开发有限公司</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">英文名称</span>
+                    <span class="info-value">Beijing Huilian Technology Development Co., Ltd.</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">统一社会信用代码</span>
+                    <span class="info-value" style="font-weight: 600;">91110106MAK5CN4G29</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">法定代表人</span>
+                    <span class="info-value">高峰</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">注册资本</span>
+                    <span class="info-value">10万元</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">成立日期</span>
+                    <span class="info-value">2026年01月15日</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">注册地址</span>
+                    <span class="info-value">北京市丰台区造甲街110号27幢A3-253DC</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">联系电话</span>
+                    <span class="info-value">高峰：135-0127-2756 | 朱辰妍：186-1082-4928</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">电子邮箱</span>
+                    <span class="info-value">liftlogic@huilian-tech.com</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">官方网站</span>
+                    <span class="info-value">https://huilian-tech.com</span>
+                </div>
+            </div>
+            
+            <div class="credit-code">
+                统一社会信用代码：91110106MAK5CN4G29
+            </div>
+            
+            <div style="background: #f8fafc; padding: 2rem; border-radius: 16px;">
+                <h3 style="margin-bottom: 1rem; color: #1e293b;">公司简介</h3>
+                <p style="color: #475569; line-height: 1.8;">
+                    北京慧练技术开发有限公司成立于2026年1月15日，是一家专注于将顶尖健身经验数字化的技术创新企业。公司由拥有20年系统训练经验的高峰和全栈工程师朱辰妍联合创立，致力于通过旗下产品Lessway，为全球健身爱好者提供基于真实经验的个性化训练服务。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 旗下产品 -->
+    <section id="product" class="product">
+        <div class="container">
+            <h2 class="section-title">旗下产品：Lessway</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-icon">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                    <h3>20年经验算法</h3>
+                    <p>基于创始人高峰20年真实训练经验生成个性化计划，每个动作配有技巧要点和易错点讲解。</p>
+                </div>
+                <div class="product-card">
+                    <div class="product-icon">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <h3>打赏系统</h3>
+                    <p>用户可对认可的分享进行打赏，让有价值的分享获得回报，让经验变现。</p>
+                </div>
+                <div class="product-card">
+                    <div class="product-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3>社区活动</h3>
+                    <p>发起各类活动和挑战赛，刺激运动积极性，摆脱孤独感。</p>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 2rem;">
+                <p style="color: #64748b;">App名称：Lessway | 开发者：北京慧练技术开发有限公司</p>
+                <p style="color: #94a3b8; font-size: 0.9rem; margin-top: 1rem;">* 应用即将上线，敬请期待</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="logo.png" alt="慧练技术 Logo" style="height: 32px;">
+                    <span>慧练技术</span>
+                </div>
+                <div class="footer-links">
+                    <h4 style="color: white; margin-bottom: 1rem;">快速链接</h4>
+                    <a href="index.html">首页</a>
+                    <a href="#company">公司信息</a>
+                    <a href="#product">旗下产品</a>
+                    <a href="contact.html">联系方式</a>
+                    <a href="legal.html">隐私政策</a>
+                    <a href="legal.html">服务条款</a>
+                </div>
+                <div class="footer-contact">
+                    <h4 style="color: white; margin-bottom: 1rem;">联系方式</h4>
+                    <p><i class="fas fa-phone"></i> 135-0127-2756 (高峰)</p>
+                    <p><i class="fas fa-phone"></i> 186-1082-4928 (朱辰妍)</p>
+                    <p><i class="fas fa-envelope"></i> liftlogic@huilian-tech.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> 北京市丰台区造甲街110号27幢A3-253DC</p>
+                </div>
+            </div>
+            <div class="footer-note">
+                <p>© 2026 北京慧练技术开发有限公司 版权所有 | 统一社会信用代码：91110106MAK5CN4G29</p>
+                <p style="margin-top: 0.5rem;">本应用内容仅供参考，不能替代专业医疗建议。如有身体不适，请及时就医。</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuToggle = document.querySelector('.menu-toggle');
+            const navLinks = document.querySelector('.nav-links');
+            
+            if (menuToggle) {
+                menuToggle.addEventListener('click', function() {
+                    if (navLinks.style.display === 'flex') {
+                        navLinks.style.display = 'none';
+                    } else {
+                        navLinks.style.display = 'flex';
+                        navLinks.style.flexDirection = 'column';
+                        navLinks.style.position = 'absolute';
+                        navLinks.style.top = '100%';
+                        navLinks.style.left = '0';
+                        navLinks.style.right = '0';
+                        navLinks.style.background = '#000000';
+                        navLinks.style.padding = '2rem';
+                    }
+                });
+            }
+            
+            window.addEventListener('resize', function() {
+                if (window.innerWidth > 768 && navLinks) {
+                    navLinks.style.display = '';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
